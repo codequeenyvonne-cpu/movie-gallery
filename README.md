@@ -1,6 +1,14 @@
 # Movie Gallery
 
+[![Live site](https://img.shields.io/badge/GitHub%20Pages-live-222?style=flat-square&logo=github)](https://codequeenyvonne-cpu.github.io/movie-gallery/)
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)](https://developer.mozilla.org/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)](https://developer.mozilla.org/docs/Web/CSS)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=000)](https://developer.mozilla.org/docs/Web/JavaScript)
+[![Bootstrap](https://img.shields.io/badge/Bootstrap-5.3-7952B3?style=flat-square&logo=bootstrap&logoColor=white)](https://getbootstrap.com/)
+
 A polished, **dark-themed** movie streaming gallery frontend: browse titles, filter by category, watch trailer embeds, and explore membership-style pricing—all as a **static demo** (no backend or real payments).
+
+**Author:** [@codequeenyvonne-cpu](https://github.com/codequeenyvonne-cpu)
 
 ---
 
@@ -59,6 +67,30 @@ A polished, **dark-themed** movie streaming gallery frontend: browse titles, fil
 
 ---
 
+## Project structure
+
+```
+movie-gallery/
+├── index.html                 # GitHub Pages entry → redirects to movie-stream/
+├── README.md
+├── LICENSE
+├── assets/
+│   └── screenshots/           # README preview images
+└── movie-stream/
+    ├── index.html
+    ├── movies.html
+    ├── movie-details.html
+    ├── pricing.html
+    ├── login.html
+    ├── register.html
+    ├── contact.html
+    ├── css/style.css
+    ├── js/script.js
+    └── images/                # Logo & hero assets
+```
+
+---
+
 ## Run locally
 
 1. Clone the repository.
@@ -82,3 +114,9 @@ python -m http.server 8080
 ## Disclaimer
 
 This project is a **frontend demonstration**. Trailers, posters, and copy use placeholders or demo embeds. **No accounts, billing, or streaming rights** are implemented.
+
+---
+
+## License
+
+Released under the [MIT License](LICENSE).
